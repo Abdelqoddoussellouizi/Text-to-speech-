@@ -1,0 +1,5 @@
+customtkinter>=5.2.2
+pyttsx3>=2.90
+python-docx>=1.1.0
+pypdf>=4.0.0
+pydub>=0.25.1
